@@ -15,4 +15,8 @@ in huellitas you can find:
 
 3. Class diagram
 
+![](https://huellitastopicoslaravel.s3.amazonaws.com/diagrams/WhatsApp+Image+2021-04-07+at+11.55.56+AM.jpeg)
+
 4. Architecture diagram
+
+![](https://huellitastopicoslaravel.s3.amazonaws.com/diagrams/arquitectura+(1).jpg)
