@@ -30,11 +30,11 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 
 ## 4. Models
 
+- MUST define validations in models.
 
-
-## 5. Migrations
+- MUST define get and set methods in models. 
 
 ## 6. Others
 
-
+- must have a standard style with other developers
 
