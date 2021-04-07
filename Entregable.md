@@ -1,21 +1,15 @@
-1. Logo equipo
+1. Team logo
 
-<Dele una identidad a su equipo, diseñe un logo que represente a su equipo. Coloque en este espacio el logo de su equipo (no importa si el logo no tiene nada que ver con su proyecto). Lea el siguiente texto para que entienda que tipo de logo esperamos. >
+![](https://huellitastopicoslaravel.s3.amazonaws.com/diagrams/WhatsApp+Image+2021-04-04+at+7.29.21+PM.jpeg)
 
-COMMUNICATE TEAM PRESENCE
+2. Definitive verbal model:
 
-Great project teams have a distinct personality. People look forward to meetings with them, because they know that they’ll see a well-prepared performance that makes everyone feel good. The documentation they produce is crisp, accurate, and consistent. The team speaks with one voice.
+Huellitas is a virtual store based on a university project that seeks to test the skills acquired in the Special Topics course in software engineering. Our proposal for a virtual store is Huellitas, with small fingerprints we demonstrate our love for pets and our interest in seeking income for animal rescue foundations.
+in huellitas you can find:
+• Pet store where you can find the basic items for the care and happiness of pets.
+• Foundations Center here you will be able to know our allied foundations.
+• Donations you can make to partner foundations.
 
-There is a simple marketing trick that helps teams communicate as one: generate a brand. When you start a project, come up with a name for it, ideally something off-the-wall. (In the past, we’ve named projects after things such as killer parrots that prey on sheep, optical illusions, gerbils, cartoon characters, and mythical cities.) Spend 30 minutes coming up with a zany logo, and use it. Use your team’s name liberally when talking with people. It sounds silly, but it gives your team an identity to build on, and the world something memorable to associate with your work.
+3. Class diagram
 
-2. Modelo verbal definitivo
-
-<Explique en qué consiste el proyecto que pretende realizar, defina el alcance del proyecto, los actores involucrados y el beneficio de la propuesta que se presentará.>
-
-3. Diagrama de clases
-
-<Desarrolle el diagrama de clases del proyecto – este diagrama de clases se enfocará en el dominio de la aplicación (elementos del negocio). Enfóquese en los modelos, olvídese de los controladores, u otras clases adicionales programadas.>
-
-4. Diagrama de arquitectura
-
-<Desarrolle un diagrama de la arquitectura MVC del proyecto, enfóquese en la relación entre los clientes y el servidor, y especifique claramente las capas MVC en el diagrama.>
+4. Architecture diagram
