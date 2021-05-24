@@ -22,174 +22,28 @@ Follow the instructions found at: https://github.com/squizlabs/PHP_CodeSniffer/b
 $ phpcs /path/to/code/myfile.inc
 $ phpcs /path/to/code/my_dir
 
-~~~php
-<?php
+~~~
+After PHP_CodeSniffer has finished processing your files, you will get an error report. The report lists both errors and warnings for all files that violated the coding standard. The output looks like this:
 
-namespace Vendor\Model;
+~~~
+$ phpcs /path/to/code/myfile.php
 
-class Foo
-{
-}
+FILE: /path/to/code/myfile.php
+--------------------------------------------------------------------------------
+FOUND 5 ERROR(S) AND 1 WARNING(S) AFFECTING 5 LINE(S)
+--------------------------------------------------------------------------------
+  2 | ERROR   | Missing file doc comment
+ 20 | ERROR   | PHP keywords must be lowercase; expected "false" but found
+    |         | "FALSE"
+ 47 | ERROR   | Line not indented correctly; expected 4 spaces but found 1
+ 47 | WARNING | Equals sign not aligned with surrounding assignments
+ 51 | ERROR   | Missing function doc comment
+ 88 | ERROR   | Line not indented correctly; expected 9 spaces but found 6
+--------------------------------------------------------------------------------
+
 ~~~
 
+## 3. Additional standards
 
-## 4. Class Constants, Properties, Methods and Variables
-
-The term "class" refers to all classes, interfaces, and traits.
-
-### 4.1. Constants
-
-Class constants MUST be declared in all upper case with underscore separators.
-For example:
-
-~~~php
-<?php
-namespace Vendor\Model;
-
-class Foo
-{
-    const VERSION = '1.0';
-    const DATE_APPROVED = '2012-06-01';
-}
-~~~
-
-### 4.2. Properties
-
-This guide intentionally avoids any recommendation regarding the use of
-`$StudlyCaps`, `$camelCase`, or `$under_score` property names.
-
-Whatever naming convention is used SHOULD be applied consistently within a
-reasonable scope. That scope may be vendor-level, package-level, class-level,
-or method-level.
-
-### 4.3. Methods
-
-Method names 
-It is RECOMMENDED to call the methods with a single word but it is MUST be declared in `camelCase()`.
-
-~~~php
-<?php
-/*
-|--------------------------------------------------------------------------
-| Author: Sebastian Arboleda Botero
-| Email:  sarboledab@eafit.edu.co
-|--------------------------------------------------------------------------
-*/
-
-namespace App\Http\Controllers;
-
-use Illuminate\Http\Request;
-use App\Models\PetItem;
-
-class PetItemController extends Controller
-{
-
-    public function show($id)
-    {
-        try {
-            $data = []; //to be sent to the view
-            $petItem = PetItem::findOrFail($id);
-            $data["title"] = $petItem->getName();
-            $data["petItem"] = $petItem;
-            return view('petItem.show')->with("data", $data);
-        } catch (\Throwable $th) {
-            return back()->with('danger', 'Pet Item not found!');
-        }
-    }
-~~~
-
-### 4.4. VARIABLES
-
-Variables names 
-It is RECOMMENDED to call the variables with a single word but it is MUST be declared in `camelCase()`.
-
-~~~php
-<?php
-/*
-|--------------------------------------------------------------------------
-| Author: Sebastian Arboleda Botero
-| Email:  sarboledab@eafit.edu.co
-|--------------------------------------------------------------------------
-*/
-
-namespace App\Http\Controllers;
-
-use Illuminate\Http\Request;
-use App\Models\PetItem;
-
-class PetItemController extends Controller
-{
-
-    public function show($id)
-    {
-        try {
-            $data = []; //to be sent to the view
-            $petItem = PetItem::findOrFail($id);
-            $data["title"] = $petItem->getName();
-            $data["petItem"] = $petItem;
-            return view('petItem.show')->with("data", $data);
-        } catch (\Throwable $th) {
-            return back()->with('danger', 'Pet Item not found!');
-        }
-    }
-~~~
-
-## 5. ifs, while, try/catch and for
-
-### 5.1. ifs
-
-in Blade
-
-It is MUST to have a good indentation and continue on the line below after the @if ()
-
-in Blade
-
-~~~php
-@if($loop->iteration <= 2) 
-  <th scope="row">
-    <a href="{{ route('petItem.show', ['id' => $petItem->getId() ]) }}"> {{ $petItem->getId() }} </a>
-  </th>
-@else
-  <td>
-    <a href="{{ route('petItem.show', ['id' => $petItem->getId() ]) }}"> {{ $petItem->getId() }} </a>
-  </td>
-@endif
-~~~
-
-in controllers and the rest of the code
-
-~~~php
-<?php
-/*
-|--------------------------------------------------------------------------
-| Author: Sebastian Arboleda Botero
-| Email:  sarboledab@eafit.edu.co
-|--------------------------------------------------------------------------
-*/
-
-namespace App\Http\Controllers;
-
-use Illuminate\Http\Request;
-use App\Models\PetItem;
-
-class PetItemController extends Controller
-{
-
-    public function show($id)
-    {
-        $data = []; //to be sent to the view
-        $petItem = PetItem::findOrFail($id);
-        $data["title"] = $petItem->getName();
-        $data["petItem"] = $petItem;
-
-        if ($data == true) {
-            return view('petItem.show')->with("data", $data);
-        } else {
-            return back()->with('danger', 'Pet Item not found!');
-        }
-        
-    }
-}
-~~~
-
-
+### 3.1 Models
+All models must include a line comment with the attributes for the model. 
