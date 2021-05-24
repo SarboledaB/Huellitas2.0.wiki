@@ -22,17 +22,6 @@ Follow the instructions found at: https://github.com/squizlabs/PHP_CodeSniffer/b
 $ phpcs /path/to/code/myfile.inc
 $ phpcs /path/to/code/my_dir
 
-
-
-This means each class is in a file by itself, and is in a namespace of at
-least one level: a top-level vendor name.
-
-Class names MUST be declared in `StudlyCaps`.
-
-Code written for PHP 8 and after MUST use formal namespaces.
-
-For example:
-
 ~~~php
 <?php
 
