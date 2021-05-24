@@ -60,7 +60,7 @@ class Foundation extends Model
 {
     use HasFactory;
 
-**    //attributes id, name, email, description, created_at, updated_at**
+    //attributes id, name, email, description, created_at, updated_at
     protected $fillable = ['name','email','description'];
 }
 ~~~
