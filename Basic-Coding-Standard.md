@@ -47,3 +47,20 @@ FOUND 5 ERROR(S) AND 1 WARNING(S) AFFECTING 5 LINE(S)
 
 ### 3.1 Models
 All models must include a line comment with the attributes for the model. 
+
+~~~
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+
+class Foundation extends Model
+{
+    use HasFactory;
+
+**    //attributes id, name, email, description, created_at, updated_at**
+    protected $fillable = ['name','email','description'];
+}
+~~~
