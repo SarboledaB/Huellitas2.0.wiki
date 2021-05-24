@@ -10,26 +10,11 @@ We used the package PHPCodeSniffer (https://github.com/squizlabs/PHP_CodeSniffer
 * PSR2 (https://www.php-fig.org/psr/psr-2/) 
 * Squiz & MySource (https://github.com/squizlabs/PHP_CodeSniffer/blob/master/src/Standards/MySource/ruleset.xml)
 
-some guides were: 
-* https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-1-basic-coding-standard.md - https://guidelines.spatie.be/code-style/laravel-php
+## 1. Install PHPCodeSniffer
 
-The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as described in RFC 2119.
+Follow the instructions found at: https://github.com/squizlabs/PHP_CodeSniffer/blob/master/README.md
 
-## 1. Overview
-
-- Files MUST use only `<?php` and `<?=` tags.
-
-- Files MUST use only UTF-8 without BOM for PHP code.
-
-- Class names MUST be declared in `StudlyCaps`.
-
-- Class constants MUST be declared in all upper case with underscore separators.
-
-- Class variables MUST be declared in `camelCase`.
-
-- Method names MUST be declared in `camelCase`.
-
-## 2. Files
+## 2. Run the PHPCodeSniffer
 
 ### 2.1. PHP Tags
 
