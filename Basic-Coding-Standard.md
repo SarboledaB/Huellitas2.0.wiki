@@ -16,11 +16,12 @@ Follow the instructions found at: https://github.com/squizlabs/PHP_CodeSniffer/b
 
 ## 2. Run the PHPCodeSniffer
 
-
+### 2.1 Checking files and folders
 
 ~~~
+$ phpcs /path/to/code/myfile.inc
+$ phpcs /path/to/code/my_dir
 
-## 3. Namespace and Class Names
 
 
 This means each class is in a file by itself, and is in a namespace of at
