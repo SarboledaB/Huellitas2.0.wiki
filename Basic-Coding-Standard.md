@@ -1,6 +1,14 @@
 # Basic Coding Standard
 
-This section the team was define the standard coding over we worked the project based on other programming style guides.
+## This section specifies the coding standards with which the team has developed the project. 
+
+We used the package PHPCodeSniffer (https://github.com/squizlabs/PHP_CodeSniffer) to scan our code and make sure it was written according to multiple coding standards, which are: 
+* PEAR (https://pear.php.net/manual/en/standards.php)
+* PHPCS (https://github.com/squizlabs/PHP_CodeSniffer)
+* Zend (https://framework.zend.com/manual/2.4/en/ref/coding.standard.html)
+* PSR1 (https://www.php-fig.org/psr/psr-1/)
+* PSR2 (https://www.php-fig.org/psr/psr-2/) 
+* Squiz & MySource (https://github.com/squizlabs/PHP_CodeSniffer/blob/master/src/Standards/MySource/ruleset.xml)
 
 some guides were: 
 * https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-1-basic-coding-standard.md - https://guidelines.spatie.be/code-style/laravel-php
