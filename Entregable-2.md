@@ -1,4 +1,4 @@
-**1. Arhitecture Diagram**
+**1. Architecture Diagram**
 
 ![](https://tesw-huellitas.s3.amazonaws.com/Arquitectura.jpg)
 ![](https://tesw-huellitas.s3.amazonaws.com/Arquitectura2.jpg)
