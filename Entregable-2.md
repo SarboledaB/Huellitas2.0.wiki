@@ -8,5 +8,4 @@
 ![](https://tesw-huellitas.s3.amazonaws.com/Clases.jpg)
 
 **3. Enlace:**
-
 [tsw-huellitas.tk](http://tsw-huellitas.tk/public/)
