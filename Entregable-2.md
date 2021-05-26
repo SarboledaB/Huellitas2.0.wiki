@@ -1,11 +1,11 @@
-**1. Diagramas de Arquitectura**
+**1. Arhitecture Diagram**
 
 ![](https://tesw-huellitas.s3.amazonaws.com/Arquitectura.jpg)
 ![](https://tesw-huellitas.s3.amazonaws.com/Arquitectura2.jpg)
 
-**2. Diagrama de clases**
+**2. Class Diagram**
 
 ![](https://tesw-huellitas.s3.amazonaws.com/Clases.jpg)
 
-**3. Enlace:**
+**3. Link:**
 [tsw-huellitas.tk](http://tsw-huellitas.tk/public/)
